@@ -1,0 +1,11 @@
+{
+  "name": "party-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "@deepstream/server": "^7.0.10"
+  }
+}

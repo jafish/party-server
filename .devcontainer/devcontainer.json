@@ -1,0 +1,13 @@
+{
+  "name": "party-server",
+  "forwardPorts": [
+    6020
+  ],
+  "portsAttributes": {
+    "6020": {
+      "label": "p5.party (Deepstream)",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "npm install"
+}
