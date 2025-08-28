@@ -1,9 +1,10 @@
 import { Deepstream } from '@deepstream/server';
 
-const server = new Deepstream({
-  server: { host: '0.0.0.0', port: 6020 },
-  permission: { type: 'config' }
-});
+const server = new Deepstream({});
+
+// override defaults here:
+server.set('host', '0.0.0.0');
+server.set('port', 6020);
 
 server.start().then(() => {
   console.log('✅ Deepstream running on 0.0.0.0:6020');
